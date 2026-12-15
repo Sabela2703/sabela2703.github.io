@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тест: насколько хорошо ты знаешь астрологию? — Наталья Сарамуд</title>
+<meta name="description" content="Проверь свои знания астрологии — короткий тест от астролога Натальи Сарамуд, преподавателя онлайн-школы Константина Дарагана.">
+<meta name="keywords" content="тест по астрологии, проверить знания астрологии, астрология онлайн">
+<link rel="canonical" href="https://astrologsaramud.ru/test.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#150a2e;
+    --gold:#E8C56A; --gold-bright:#F7DE8B; --gold-dim:#b8944a;
+    --violet:#7B2CBF;
+    --parchment:#f6ecd8; --ink:#2a1d12; --ink-soft:#5a4a34;
+    --serif-display:'Fraunces','Georgia',serif; --serif-body:'EB Garamond','Georgia',serif;
+    --ok:#3f8f5c; --bad:#b4483a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:var(--serif-body); background:var(--parchment); color:var(--ink); line-height:1.7;}
+  .top{background:var(--night); padding:26px;}
+  .back-link{display:inline-block; color:var(--gold-bright); text-decoration:none; font-size:17.5px; border-bottom:1px solid rgba(232,197,106,.4); padding-bottom:2px;}
+  .container{max-width:640px; margin:0 auto; padding:60px 26px 90px;}
+  .kicker{text-transform:uppercase; letter-spacing:.22em; font-size:14px; color:var(--violet);}
+  h1{font-family:var(--serif-display); font-weight:500; font-size:clamp(26px,5vw,38px); color:var(--ink); margin:14px 0 14px;}
+  .lead{font-size:20.5px; color:var(--ink-soft); max-width:560px;}
+
+  /* ============ QUIZ ============ */
+  .quiz-box{margin-top:44px; background:#fff; border:1px solid rgba(123,44,191,.16); border-radius:20px; padding:34px 30px; box-shadow:0 20px 44px -22px rgba(42,29,18,.3);}
+
+  .progress-track{height:6px; background:rgba(123,44,191,.12); border-radius:999px; overflow:hidden; margin-bottom:26px;}
+  .progress-fill{height:100%; width:0%; background:linear-gradient(90deg,var(--violet),var(--gold)); border-radius:999px; transition:width .4s ease;}
+  .progress-label{font-size:14.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:18px;}
+
+  .q-text{font-family:var(--serif-display); font-weight:500; font-size:22px; color:var(--ink); margin-bottom:22px;}
+  .options{display:flex; flex-direction:column; gap:12px;}
+  .opt-btn{
+    text-align:left; font-family:var(--serif-body); font-size:19.5px; color:var(--ink);
+    background:var(--parchment); border:1.5px solid rgba(123,44,191,.2); border-radius:12px;
+    padding:15px 18px; cursor:pointer; transition:.15s ease; line-height:1.5;
+  }
+  .opt-btn:hover{border-color:var(--violet); background:#fff;}
+  .opt-btn.correct{background:rgba(63,143,92,.12); border-color:var(--ok); color:#2b5e3d;}
+  .opt-btn.wrong{background:rgba(180,72,58,.1); border-color:var(--bad); color:#7a2f24;}
+  .opt-btn[disabled]{cursor:default;}
+
+  .q-explain{margin-top:16px; font-size:18px; color:var(--ink-soft); font-style:italic; border-left:3px solid var(--gold); padding-left:14px; display:none;}
+  .q-explain.show{display:block;}
+
+  .next-wrap{margin-top:24px; text-align:right;}
+  .btn{display:inline-flex; align-items:center; gap:8px; font-family:var(--serif-body); font-size:19.5px; padding:13px 28px; border-radius:999px; text-decoration:none; border:none; cursor:pointer;}
+  .btn-violet{background:linear-gradient(135deg,var(--violet),#5a17b0); color:#fff; font-weight:600;}
+  .btn-violet:disabled{opacity:.35; cursor:not-allowed;}
+
+  .result{display:none; text-align:center;}
+  .result.show{display:block;}
+  .result .score{font-family:var(--serif-display); font-size:52px; color:var(--violet); font-weight:600;}
+  .result .score span{font-size:24px; color:var(--ink-soft); font-family:var(--serif-body);}
+  .result .verdict{font-family:var(--serif-display); font-size:22px; margin:14px 0 10px; color:var(--ink);}
+  .result p{font-size:19.5px; color:var(--ink-soft); max-width:480px; margin:0 auto;}
+
+  .final-block{margin-top:30px; text-align:center; padding:30px; background:linear-gradient(160deg, rgba(123,44,191,.08), rgba(232,197,106,.12)); border:1px solid rgba(123,44,191,.25); border-radius:18px;}
+  footer{text-align:center; padding:30px; color:rgba(246,236,216,.4); font-size:15px; background:var(--night);}
+</style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document,"script","https://mc.yandex.ru/metrika/tag.js?id=111422103", "ym");
+
+   ym(111422103, "init", {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/111422103" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+
+<div class="top"><a href="index.html" class="back-link">← На главную</a></div>
+
+<div class="container">
+  <div class="kicker">Тест</div>
+  <h1>Насколько хорошо ты знаешь астрологию?</h1>
+  <p class="lead">5 вопросов, 1 правильный ответ из трёх. Проверьте себя — а в конце узнаете, что тест не покажет.</p>
+
+  <div class="quiz-box">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-label" id="progressLabel">Вопрос 1 из 5</div>
+
+    <div id="quizArea">
+      <div class="q-text" id="qText"></div>
+      <div class="options" id="optionsArea"></div>
+      <div class="q-explain" id="qExplain"></div>
+      <div class="next-wrap"><button class="btn btn-violet" id="nextBtn" disabled>Далее →</button></div>
+    </div>
+
+    <div class="result" id="resultArea">
+      <div class="score" id="scoreNum">0<span>/5</span></div>
+      <div class="verdict" id="verdict"></div>
+      <p id="verdictText"></p>
+    </div>
+  </div>
+
+  <div class="final-block">
+    <p style="font-size:20.5px;">Тест — это игра. Настоящая натальная карта раскроет то, что не покажет ни один вопрос с тремя вариантами ответа.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:16px;">
+      <a href="https://t.me/saramud" class="btn btn-violet" target="_blank" rel="noopener">Telegram →</a>
+      <a href="https://max.ru/u/f9LHodD0cOIcWe3cP-4QV_gbiA-oKm0bbhqEDQEGuFlyoEZcmPsOK6b4kXY" class="btn" target="_blank" rel="noopener" style="border:1.5px solid var(--violet); color:var(--violet); background:transparent; font-weight:600;">MAX →</a>
+    </div>
+  </div>
+</div>
+
+<footer>☀️ Наталья Сарамуд · Астролог · Психотерапевт
+  <div style="font-size:14px; margin-top:8px; opacity:.7;">ИП Сарамуд Наталья Георгиевна · г. Москва, ул. Академика Королёва, д. 21 · ИНН 380106365040 · ОГРНИП 320246800034482 · <a href="privacy.html" style="color:var(--gold-bright);">Политика конфиденциальности</a></div>
+</footer>
+
+<script>
+const QUESTIONS = [
+  {
+    q: "Сколько знаков зодиака в западной астрологии?",
+    options: ["10", "12", "13"],
+    correct: 1,
+    explain: "12 знаков — от Овна до Рыб, по 30° каждый, всего 360° зодиакального круга."
+  },
+  {
+    q: "Что показывает Асцендент в натальной карте?",
+    options: ["Знак, в котором стоит Солнце", "То, как вас видят окружающие, вашу «маску» и стиль подачи себя", "Финансовое положение человека"],
+    correct: 1,
+    explain: "Асцендент — знак на восточном горизонте в момент рождения. Это первое впечатление, которое вы производите."
+  },
+  {
+    q: "Что на самом деле означает «ретроградный Меркурий»?",
+    options: ["Планета физически летит назад в космосе", "Иллюзия обратного движения планеты при взгляде с Земли — влияет на связь, технику, договорённости", "Особый день в конце астрологического года"],
+    correct: 1,
+    explain: "Меркурий не движется назад физически — это оптический эффект из-за разной скорости орбит Земли и Меркурия."
+  },
+  {
+    q: "Сколько астрологических домов в натальной карте?",
+    options: ["8", "10", "12"],
+    correct: 2,
+    explain: "12 домов — сферы жизни: от личности (1-й дом) до кармы и скрытого (12-й дом)."
+  },
+  {
+    q: "Что такое синастрия?",
+    options: ["Гороскоп на конкретный день", "Сравнение двух натальных карт для анализа совместимости", "Прогноз событий для целой страны"],
+    correct: 1,
+    explain: "Синастрия — наложение двух карт друг на друга, чтобы увидеть, как люди влияют друг на друга в паре."
+  }
+];
+
+let current = 0;
+let score = 0;
+let answered = false;
+
+const qText = document.getElementById('qText');
+const optionsArea = document.getElementById('optionsArea');
+const qExplain = document.getElementById('qExplain');
+const nextBtn = document.getElementById('nextBtn');
+const progressFill = document.getElementById('progressFill');
+const progressLabel = document.getElementById('progressLabel');
+const quizArea = document.getElementById('quizArea');
+const resultArea = document.getElementById('resultArea');
+
+function renderQuestion(){
+  answered = false;
+  nextBtn.disabled = true;
+  qExplain.classList.remove('show');
+  const item = QUESTIONS[current];
+  qText.textContent = item.q;
+  optionsArea.innerHTML = '';
+  item.options.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'opt-btn';
+    btn.textContent = opt;
+    btn.onclick = () => selectOption(i, btn);
+    optionsArea.appendChild(btn);
+  });
+  progressFill.style.width = ((current) / QUESTIONS.length * 100) + '%';
+  progressLabel.textContent = `Вопрос ${current + 1} из ${QUESTIONS.length}`;
+}
+
+function selectOption(i, btn){
+  if(answered) return;
+  answered = true;
+  const item = QUESTIONS[current];
+  const allBtns = optionsArea.querySelectorAll('.opt-btn');
+  allBtns.forEach((b, idx) => {
+    b.disabled = true;
+    if(idx === item.correct) b.classList.add('correct');
+    else if(idx === i) b.classList.add('wrong');
+  });
+  if(i === item.correct) score++;
+  qExplain.textContent = item.explain;
+  qExplain.classList.add('show');
+  nextBtn.disabled = false;
+  progressFill.style.width = ((current + 1) / QUESTIONS.length * 100) + '%';
+}
+
+nextBtn.onclick = () => {
+  current++;
+  if(current < QUESTIONS.length){
+    renderQuestion();
+  } else {
+    showResult();
+  }
+};
+
+function showResult(){
+  quizArea.style.display = 'none';
+  progressLabel.textContent = 'Готово!';
+  resultArea.classList.add('show');
+  document.getElementById('scoreNum').innerHTML = score + '<span>/' + QUESTIONS.length + '</span>';
+  let verdict, text;
+  if(score <= 1){
+    verdict = 'Только открываете астрологию';
+    text = 'Отличная точка старта — впереди много интересного. Натальная карта расскажет о вас гораздо больше, чем любой тест.';
+  } else if(score <= 3){
+    verdict = 'Базовое понимание есть';
+    text = 'Вы уже что-то знаете, но настоящая глубина открывается на консультации или в обучении — там нет вариантов «угадать».';
+  } else {
+    verdict = 'Хорошо ориентируетесь!';
+    text = 'Вы неплохо разбираетесь в основах. Но даже с этим багажом личная карта покажет то, что не увидеть по учебнику — вашу индивидуальную комбинацию.';
+  }
+  document.getElementById('verdict').textContent = verdict;
+  document.getElementById('verdictText').textContent = text;
+}
+
+renderQuestion();
+</script>
+
+
+<div id="cookieBanner" style="position:fixed; left:0; right:0; bottom:0; z-index:9999; background:var(--night); border-top:1px solid rgba(232,197,106,.3); padding:16px 20px; display:none; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap;">
+  <span style="color:rgba(246,236,216,.8); font-size:15.5px; max-width:520px;">Мы используем файлы cookie и внешние шрифты (Google Fonts) для корректной работы сайта. Подробнее — в <a href="privacy.html" style="color:var(--gold-bright);">политике конфиденциальности</a>.</span>
+  <span style="display:flex; gap:10px;">
+    <button onclick="window.cookieConsent('accepted')" style="padding:9px 18px; border-radius:999px; border:none; background:linear-gradient(135deg,var(--violet),#5a17b0); color:#fff; font-size:15px; cursor:pointer;">Принять</button>
+    <button onclick="window.cookieConsent('declined')" style="padding:9px 18px; border-radius:999px; border:1px solid rgba(232,197,106,.4); background:transparent; color:var(--gold-bright); font-size:15px; cursor:pointer;">Отклонить</button>
+  </span>
+</div>
+<script>
+  (function(){
+    var saved = localStorage.getItem('cookieConsent');
+    var banner = document.getElementById('cookieBanner');
+    if(!saved){ banner.style.display = 'flex'; }
+    window.cookieConsent = function(choice){
+      localStorage.setItem('cookieConsent', choice);
+      banner.style.display = 'none';
+    };
+  })();
+</script>
+</body>
+</html>

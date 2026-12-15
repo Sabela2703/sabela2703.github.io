@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мастер-класс «8-й дом: опасность в гороскопе» — Наталья Сарамуд</title>
+<meta name="description" content="Мастер-класс астролога Натальи Сарамуд о 8-м доме гороскопа: трансформация, кризисы, чужие ресурсы. Разбор реальных карт, живой эфир и запись.">
+<meta name="keywords" content="8 дом гороскопа, мастер-класс по астрологии, опасность в гороскопе, астролог мастер-класс онлайн">
+<link rel="canonical" href="https://astrologsaramud.ru/masterklass-8-dom.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#150a2e; --night-2:#1c0f3d; --night-3:#241553;
+    --violet:#7B2CBF; --violet-soft:#9c5fd6;
+    --gold:#E8C56A; --gold-bright:#F7DE8B; --gold-dim:#b8944a;
+    --parchment:#f6ecd8; --ink:#2a1d12; --ink-soft:#5a4a34;
+    --serif-display:'Fraunces','Georgia',serif; --serif-body:'EB Garamond','Georgia',serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--serif-body); background:var(--night); color:#f1e6cf; line-height:1.7; overflow-x:hidden; -webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  ::selection{background:var(--gold); color:var(--night);}
+
+  .grain{position:fixed; inset:0; pointer-events:none; z-index:999; opacity:.05; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+  .stars{position:absolute; inset:0; overflow:hidden; pointer-events:none;}
+  .stars span{position:absolute; width:2px; height:2px; border-radius:50%; background:var(--gold-bright); opacity:.5; animation:twinkle 5s ease-in-out infinite;}
+  @keyframes twinkle{ 0%,100%{opacity:.15;} 50%{opacity:.85;} }
+
+  .container{max-width:760px; margin:0 auto; padding:0 26px;}
+  .top{padding:24px 0;}
+  .back-link{display:inline-block; margin-left:26px; color:var(--gold-bright); text-decoration:none; font-size:14px; border-bottom:1px solid rgba(232,197,106,.4); padding-bottom:2px;}
+
+  /* HERO with giant 8 watermark */
+  .hero{position:relative; padding:70px 0 76px; text-align:center; overflow:hidden;
+    background:
+      radial-gradient(ellipse 900px 500px at 50% -10%, rgba(156,95,214,.4), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 85% 90%, rgba(123,44,191,.3), transparent 60%),
+      linear-gradient(180deg, var(--night) 0%, var(--night-2) 55%, var(--night-3) 100%);
+  }
+  .giant-eight{position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-family:var(--serif-display); font-size:min(70vw,620px); font-weight:600; color:rgba(232,197,106,.05); line-height:1; pointer-events:none; user-select:none; z-index:1;}
+  .badge-premium{display:inline-flex; align-items:center; gap:8px; background:rgba(123,44,191,.18); border:1px solid rgba(232,197,106,.5); color:var(--gold-bright); padding:9px 22px; border-radius:999px; font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin-bottom:28px; position:relative; z-index:2;}
+  .hero h1{position:relative; z-index:2; font-family:var(--serif-display); font-weight:500; font-size:clamp(34px,6.4vw,58px); line-height:1.1; margin-bottom:20px;
+    color:var(--gold-bright);
+    background:linear-gradient(180deg,#fff 0%, var(--gold-bright) 65%, var(--gold) 100%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;}
+  @supports not (-webkit-background-clip:text){ .hero h1{ background:none; -webkit-text-fill-color:unset; } }
+  .hero .sub{position:relative; z-index:2; font-family:var(--serif-display); font-style:italic; font-weight:400; font-size:clamp(18px,2.8vw,23px); color:#f1e6cf; opacity:.95; max-width:580px; margin:0 auto 34px;}
+
+  .facts-strip{position:relative; z-index:2; display:flex; gap:0; justify-content:center; flex-wrap:wrap; margin-bottom:38px; border:1px solid rgba(232,197,106,.3); border-radius:18px; overflow:hidden; max-width:600px; margin-left:auto; margin-right:auto;}
+  .facts-strip div{flex:1; min-width:140px; padding:18px 16px; text-align:center; border-right:1px solid rgba(232,197,106,.2);}
+  .facts-strip div:last-child{border-right:none;}
+  .facts-strip b{display:block; font-family:var(--serif-display); color:var(--gold-bright); font-size:18px; margin-bottom:3px;}
+  .facts-strip span{font-size:13px; text-transform:uppercase; letter-spacing:.07em; color:rgba(246,236,216,.85);}
+
+  .btn{display:inline-flex; align-items:center; gap:10px; font-family:var(--serif-body); font-size:21px; padding:20px 44px; border-radius:999px; text-decoration:none; border:none; cursor:pointer; position:relative; transition:transform .3s cubic-bezier(.16,.8,.24,1), box-shadow .3s;}
+  .btn-gold{background-color:var(--gold); background:linear-gradient(135deg,var(--gold-bright),var(--gold) 55%,var(--gold-dim)); color:var(--night); font-weight:700; box-shadow:0 10px 36px -4px rgba(232,197,106,.75);}
+  .btn-gold:hover{transform:translateY(-3px); box-shadow:0 16px 44px -6px rgba(232,197,106,.75);}
+  .btn-outline{border:1.5px solid rgba(232,197,106,.5); color:var(--gold-bright); background:rgba(232,197,106,.06);}
+  .btn-outline:hover{background:rgba(232,197,106,.14); transform:translateY(-2px);}
+  .cta-row{position:relative; z-index:2; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
+
+  .section{padding:74px 0; position:relative;}
+  .section-parchment{background:var(--parchment); color:var(--ink);}
+  .kicker{font-size:12px; letter-spacing:.24em; text-transform:uppercase; color:var(--violet); margin-bottom:14px;}
+  .section-dark .kicker{color:var(--gold);}
+  h2{font-family:var(--serif-display); font-weight:500; font-size:clamp(26px,4vw,36px); margin-bottom:22px;}
+  .section-parchment h2{color:var(--ink);}
+  .section-dark h2{color:#fbf3e4;}
+  .lead-text{font-size:19px; max-width:620px;}
+  .section-parchment .lead-text{color:var(--ink-soft);}
+  .section-dark .lead-text{color:rgba(246,236,216,.85);}
+
+  /* 8th house explainer */
+  .risk-grid{margin-top:40px; display:grid; grid-template-columns:1fr 1fr; gap:22px;}
+  .risk-card{background:#fff; border-radius:18px; padding:28px 26px; box-shadow:0 14px 34px -18px rgba(42,29,18,.3);}
+  .risk-card.no{border:1.5px solid rgba(180,72,58,.25);}
+  .risk-card.yes{border:1.5px solid rgba(123,44,191,.3);}
+  .risk-card .tag{font-size:12px; text-transform:uppercase; letter-spacing:.12em; font-weight:600; margin-bottom:10px;}
+  .risk-card.no .tag{color:#b4483a;}
+  .risk-card.yes .tag{color:var(--violet);}
+  .risk-card p{font-size:16.5px; color:var(--ink); line-height:1.6;}
+  @media(max-width:640px){ .risk-grid{grid-template-columns:1fr;} }
+
+  /* Program modules */
+  .module{background:rgba(255,255,255,.03); border:1px solid rgba(232,197,106,.18); border-radius:16px; padding:22px 24px; margin-bottom:14px;}
+  .module b{color:var(--gold-bright); font-family:var(--serif-display); font-size:17px; display:block; margin-bottom:6px;}
+  .module p{font-size:16px; color:rgba(246,236,216,.75);}
+
+  /* For whom */
+  .segments{margin-top:36px; display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .segment{text-align:center; padding:8px;}
+  .segment .icon{width:54px; height:54px; margin:0 auto 16px; border-radius:50%; background:var(--night-2); border:1.5px solid var(--gold); display:flex; align-items:center; justify-content:center; font-family:var(--serif-display); font-size:22px; color:var(--gold-bright);}
+  .segment p{font-size:15px; color:var(--ink-soft);}
+  @media(max-width:640px){ .segments{grid-template-columns:1fr;} }
+
+  /* What you get */
+  .get-list{list-style:none; margin-top:32px; display:flex; flex-direction:column; gap:16px;}
+  .get-list li{display:flex; gap:16px; align-items:flex-start; font-size:17px; color:var(--ink);}
+  .get-list li::before{content:"✦"; color:var(--violet); font-size:18px; flex-shrink:0; margin-top:2px;}
+
+  /* Price block */
+  .price-block{margin-top:0; text-align:center; padding:54px 36px; background:linear-gradient(160deg, rgba(232,197,106,.14), rgba(123,44,191,.2)); border:1.5px solid rgba(232,197,106,.35); border-radius:26px;}
+  .price-block .price-note{font-size:17px; color:rgba(246,236,216,.85); margin-bottom:8px;}
+  .price-block .deadline{font-size:14px; color:var(--gold-bright); margin-bottom:28px; letter-spacing:.03em;}
+
+  footer{text-align:center; padding:34px 26px; color:rgba(246,236,216,.4); font-size:13px; background:var(--night);}
+  footer a{color:var(--gold-bright);}
+
+  #cookieBanner{position:fixed; left:0; right:0; bottom:0; z-index:9999; background:var(--night); border-top:1px solid rgba(232,197,106,.3); padding:16px 20px; display:none; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap;}
+</style>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document,"script","https://mc.yandex.ru/metrika/tag.js?id=111422103", "ym");
+
+   ym(111422103, "init", {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/111422103" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+
+<div class="grain"></div>
+
+<div class="top"><a href="index.html" class="back-link">← На главную</a></div>
+
+<section class="hero">
+  <div class="giant-eight">8</div>
+  <div class="stars" id="starsHero"></div>
+  <div class="container">
+    <div class="badge-premium">✦ Мастер-класс</div>
+    <h1>8-й дом: опасность в гороскопе</h1>
+    <p class="sub">Дом трансформации, кризисов и чужих ресурсов — научитесь читать в нём реальные риски, а не надуманные страхи.</p>
+
+    <div class="facts-strip">
+      <div><b>17 сентября, 19:00 МСК</b><span>Дата</span></div>
+      <div><b>Живой эфир + запись</b><span>Формат</span></div>
+      <div><b>3900₽</b><span>Стоимость</span></div>
+    </div>
+
+    <div class="cta-row">
+      <a href="https://astroshkola.getcourse.ru/landing/8dom" class="btn btn-gold" target="_blank" rel="noopener">Узнать стоимость и записаться →</a>
+      <a href="https://max.ru/u/f9LHodD0cOIcWe3cP-4QV_gbiA-oKm0bbhqEDQEGuFlyoEZcmPsOK6b4kXY" class="btn btn-outline" target="_blank" rel="noopener">MAX</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-parchment">
+  <div class="container">
+    <div class="kicker">Что такое 8-й дом</div>
+    <h2>Самый пугающий дом гороскопа — и самый непонятый</h2>
+    <p class="lead-text">8-й дом отвечает за трансформацию, кризисы, чужие ресурсы (наследство, партнёрские деньги, долги), тайное и то, что скрыто от посторонних глаз. Именно здесь чаще всего ищут «опасность» — и чаще всего ошибаются в трактовке.</p>
+
+    <div class="risk-grid">
+      <div class="risk-card no">
+        <div class="tag">Ошибка новичка</div>
+        <p>Увидеть сложную планету в 8-м доме и решить, что жизнь под угрозой — без понимания контекста всей карты.</p>
+      </div>
+      <div class="risk-card yes">
+        <div class="tag">Профессиональный взгляд</div>
+        <p>8-й дом — это про глубину и трансформацию. Умение отличить реальную зону риска от точки роста через кризис — и есть настоящее мастерство чтения карты.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="stars" id="starsProgram"></div>
+  <div class="container" style="position:relative; z-index:2;">
+    <div class="kicker">Программа</div>
+    <h2>Что разберём на мастер-классе</h2>
+
+    <div class="module"><b>Блок 1 — Анатомия 8-го дома</b><p>Управители, планеты, аспекты — из чего складывается трактовка, и почему нельзя судить по одному фактору.</p></div>
+    <div class="module"><b>Блок 2 — Реальная опасность vs надуманный страх</b><p>Чёткие критерии, отличающие зону настоящего риска от завышенной тревожности при чтении карты.</p></div>
+    <div class="module"><b>Блок 3 — Прогностика: когда именно сработает</b><p>Как определить время события по натальной карте: транзиты, дирекции и прогрессии — три рабочих метода прогноза, и как их сверять между собой для точности.</p></div>
+    <div class="module"><b>Блок 4 — Разбор реальных карт</b><p>Живые примеры (обезличенные кейсы из практики) — как выглядит грамотный профессиональный разбор 8-го дома от начала до конца.</p></div>
+    <div class="module"><b>Блок 5 — Что делать с находкой</b><p>Психологические и практические инструменты: как прожить информацию о риске, не впадая в панику или отрицание.</p></div>
+  </div>
+</section>
+
+<section class="section section-parchment">
+  <div class="container">
+    <div class="kicker">Для кого</div>
+    <h2>Мастер-класс подойдёт, если вы</h2>
+    <div class="segments">
+      <div class="segment"><div class="icon">1</div><p>Уже разбираетесь в основах астрологии и хотите углубить понимание сложных домов карты</p></div>
+      <div class="segment"><div class="icon">2</div><p>Нашли у себя в карте «пугающий» аспект и хотите разобраться профессионально, а не гадать</p></div>
+      <div class="segment"><div class="icon">3</div><p>Практикующий консультант, которому важно уверенно читать 8-й дом клиентам</p></div>
+    </div>
+
+    <div class="kicker" style="margin-top:60px;">Что получите</div>
+    <h2>После мастер-класса у вас будет</h2>
+    <ul class="get-list">
+      <li>Чёткая методика чтения 8-го дома — без мистики и запугивания</li>
+      <li>Разбор минимум одного реального кейса живьём в эфире</li>
+      <li>Запись мастер-класса — можно пересматривать в своём темпе</li>
+      <li>Сертификат об участии</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="stars" id="starsFinal"></div>
+  <div class="container" style="position:relative; z-index:2;">
+    <div class="price-block">
+      <div class="price-note">17 сентября, 19:00 МСК · 3900₽</div>
+      <div class="deadline">Количество мест на живой эфир ограничено</div>
+      <div class="cta-row">
+        <a href="https://astroshkola.getcourse.ru/landing/8dom" class="btn btn-gold" target="_blank" rel="noopener">Записаться →</a>
+        <a href="https://max.ru/u/f9LHodD0cOIcWe3cP-4QV_gbiA-oKm0bbhqEDQEGuFlyoEZcmPsOK6b4kXY" class="btn btn-outline" target="_blank" rel="noopener">MAX</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  ☀️ Наталья Сарамуд · Астролог · Психотерапевт
+  <div style="font-size:12px; margin-top:8px; opacity:.7;">ИП Сарамуд Наталья Георгиевна · г. Москва, ул. Академика Королёва, д. 21 · ИНН 380106365040 · ОГРНИП 320246800034482 · <a href="privacy.html">Политика конфиденциальности</a></div>
+</footer>
+
+<div id="cookieBanner">
+  <span style="color:rgba(246,236,216,.8); font-size:13.5px; max-width:520px;">Мы используем файлы cookie и внешние шрифты (Google Fonts) для корректной работы сайта. Подробнее — в <a href="privacy.html" style="color:var(--gold-bright);">политике конфиденциальности</a>.</span>
+  <span style="display:flex; gap:10px;">
+    <button onclick="window.cookieConsent('accepted')" style="padding:9px 18px; border-radius:999px; border:none; background:linear-gradient(135deg,var(--violet),#5a17b0); color:#fff; font-size:13px; cursor:pointer;">Принять</button>
+    <button onclick="window.cookieConsent('declined')" style="padding:9px 18px; border-radius:999px; border:1px solid rgba(232,197,106,.4); background:transparent; color:var(--gold-bright); font-size:13px; cursor:pointer;">Отклонить</button>
+  </span>
+</div>
+
+<script>
+  function makeStars(id, count){
+    const el = document.getElementById(id);
+    if(!el) return;
+    let html = '';
+    for(let i=0;i<count;i++){
+      const top = Math.random()*100;
+      const left = Math.random()*100;
+      const delay = (Math.random()*5).toFixed(2);
+      const dur = (3 + Math.random()*4).toFixed(2);
+      const size = (Math.random()<0.15) ? 3 : 2;
+      html += `<span style="top:${top}%; left:${left}%; animation-delay:${delay}s; animation-duration:${dur}s; width:${size}px; height:${size}px;"></span>`;
+    }
+    el.innerHTML = html;
+  }
+  makeStars('starsHero', 70);
+  makeStars('starsProgram', 40);
+  makeStars('starsFinal', 40);
+
+  (function(){
+    var saved = localStorage.getItem('cookieConsent');
+    var banner = document.getElementById('cookieBanner');
+    if(!saved){ banner.style.display = 'flex'; }
+    window.cookieConsent = function(choice){
+      localStorage.setItem('cookieConsent', choice);
+      banner.style.display = 'none';
+    };
+  })();
+</script>
+
+</body>
+</html>
