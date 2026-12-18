@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free 2027 Astrology Forecast by Sun Sign: Your Year Ahead — Natalia Saramud</title>
+<meta name="description" content="Free 2027 astrology forecast by sun sign: see which planets transit your Sun in the year ahead, and when. Calculated in your browser; your birth date is never sent anywhere.">
+<meta name="keywords" content="free 2027 astrology forecast, 2027 horoscope by sun sign, year ahead astrology, 2027 transits, Jupiter Saturn 2027, birth date forecast">
+<link rel="canonical" href="https://astrologsaramud.ru/prognoz-en.html">
+<link rel="alternate" hreflang="ru" href="https://astrologsaramud.ru/prognoz.html">
+<link rel="alternate" hreflang="en" href="https://astrologsaramud.ru/prognoz-en.html">
+<link rel="alternate" hreflang="x-default" href="https://astrologsaramud.ru/prognoz.html">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#150a2e; --night-2:#1c0f3d;
+    --gold:#E8C56A; --gold-bright:#F7DE8B; --gold-dim:#b8944a;
+    --violet:#7B2CBF;
+    --serif-display:'Fraunces','Georgia',serif; --serif-body:'EB Garamond','Georgia',serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:var(--serif-body); background:var(--night); color:#f1e6cf; line-height:1.7;}
+  .container{max-width:780px; margin:0 auto; padding:60px 26px 90px;}
+  .back-link{display:inline-block; margin-bottom:34px; color:var(--gold-bright); text-decoration:none; font-size:17.5px; border-bottom:1px solid rgba(232,197,106,.4); padding-bottom:2px;}
+  .kicker{text-transform:uppercase; letter-spacing:.22em; font-size:14px; color:var(--gold);}
+  h1{font-family:var(--serif-display); font-weight:500; font-size:clamp(28px,5vw,42px); color:#fbf3e4; margin:14px 0 18px;}
+  .lead{font-size:21px; color:rgba(246,236,216,.82); max-width:620px;}
+  .form-box{margin-top:34px; background:rgba(255,255,255,.03); border:1px solid rgba(232,197,106,.18); border-radius:16px; padding:26px 28px;}
+  label{display:block; font-size:18px; color:var(--gold-bright); margin-bottom:8px;}
+  .row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
+  input[type=text]{font-family:var(--serif-body); font-size:21px; padding:12px 18px; width:220px; max-width:100%; color:#fbf3e4; background:var(--night-2); border:1.5px solid rgba(232,197,106,.4); border-radius:12px; outline:none;}
+  input[type=text]:focus{border-color:var(--gold-bright);}
+  .hint{font-size:16px; color:rgba(246,236,216,.6); margin-top:10px;}
+  .err{color:#ff9d8f; font-size:18px; margin-top:12px; min-height:1.2em;}
+  .btn{display:inline-flex; align-items:center; gap:8px; font-family:var(--serif-body); font-size:19.5px; padding:13px 28px; border-radius:999px; text-decoration:none; border:none; cursor:pointer;}
+  .btn-gold{background:linear-gradient(135deg,var(--gold-bright),var(--gold) 55%,var(--gold-dim)); color:var(--night); font-weight:600;}
+  .result{margin-top:34px;}
+  .fc-part{background:rgba(255,255,255,.03); border:1px solid rgba(232,197,106,.18); border-radius:16px; padding:24px 26px; margin-bottom:18px; white-space:pre-wrap; overflow-wrap:anywhere; font-size:19px; color:rgba(246,236,216,.88);}
+  .final-block{margin-top:40px; text-align:center; padding:34px; background:linear-gradient(160deg, rgba(232,197,106,.1), rgba(123,44,191,.14)); border:1px solid rgba(232,197,106,.3); border-radius:18px;}
+  .final-block p{font-size:20.5px;}
+  footer{text-align:center; padding:30px; color:rgba(246,236,216,.4); font-size:15px;}
+  footer a{color:var(--gold-bright);}
+  [hidden]{display:none !important;}
+</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+
+<div class="container">
+  <a href="index.html" class="back-link">← Home</a>
+  <div class="kicker">Free forecast</div>
+  <h1>Your key period of 2027</h1>
+  <p class="lead">Enter your birth date to see which planets touch your Sun in 2027, and when. The calculation runs right in your browser: your date is never sent anywhere or stored.</p>
+
+  <form class="form-box" id="fcForm" autocomplete="off" novalidate>
+    <label for="bd">Date of birth</label>
+    <div class="row">
+      <input type="text" id="bd" name="bd" inputmode="numeric" placeholder="DD/MM/YYYY" maxlength="10" autocomplete="off" aria-describedby="bdHint bdErr">
+      <button type="submit" class="btn btn-gold">Show my forecast</button>
+    </div>
+    <div class="hint" id="bdHint">For example, 27/03/1990 (day first). This is a general forecast by Sun sign, without birth time or place.</div>
+    <div class="err" id="bdErr" role="alert"></div>
+  </form>
+
+  <div class="result" id="result" hidden aria-live="polite"></div>
+
+  <div class="final-block">
+    <p>Natalia prepares the full forecast by hand: from your exact birth time and place, taking your whole chart into account.</p>
+    <a href="https://t.me/saramud" class="btn btn-gold" style="margin-top:18px;" rel="noopener">Book a personal consultation →</a>
+  </div>
+</div>
+
+<footer>☀️ Natalia Saramud · Astrologer · Psychotherapist
+  <div style="font-size:14px; margin-top:8px; opacity:.7;">Sole proprietor Natalia G. Saramud · Moscow, Russia · INN 380106365040 · OGRNIP 320246800034482 · <a href="privacy.html">Privacy policy (in Russian)</a></div>
+</footer>
+
+<script>
+// ===== CORE: the code below is carried over verbatim from the Russian page (EPH27 ... forecastText logic unchanged); only the text strings are translated =====
+/*CORE_BEGIN*/
+const EPH27 = {"U":[6229,6226,6223,6220,6217,6214,6212,6209,6207,6204,6202,6200,6197,6195,6193,6191,6189,6187,6186,6184,6182,6181,6179,6178,6177,6176,6175,6174,6173,6172,6171,6170,6170,6169,6169,6169,6168,6168,6168,6168,6168,6169,6169,6169,6170,6170,6171,6172,6173,6174,6175,6176,6177,6178,6180,6181,6183,6184,6186,6188,6190,6192,6194,6196,6198,6200,6203,6205,6208,6210,6213,6216,6219,6221,6224,6228,6231,6234,6237,6241,6244,6247,6251,6255,6258,6262,6266,6270,6274,6278,6282,6286,6290,6295,6299,6303,6308,6312,6317,6321,6326,6331,6336,6340,6345,6350,6355,6360,6365,6370,6375,6380,6386,6391,6396,6401,6407,6412,6418,6423,6428,6434,6439,6445,6451,6456,6462,6467,6473,6479,6485,6490,6496,6502,6508,6513,6519,6525,6531,6537,6542,6548,6554,6560,6566,6572,6578,6583,6589,6595,6601,6607,6613,6619,6624,6630,6636,6642,6648,6653,6659,6665,6671,6676,6682,6688,6693,6699,6705,6710,6716,6721,6727,6732,6738,6743,6748,6754,6759,6764,6770,6775,6780,6785,6790,6795,6800,6805,6810,6815,6820,6825,6829,6834,6839,6843,6848,6852,6857,6861,6865,6870,6874,6878,6882,6886,6890,6894,6898,6902,6905,6909,6912,6916,6919,6923,6926,6929,6933,6936,6939,6942,6945,6947,6950,6953,6955,6958,6960,6963,6965,6967,6969,6971,6973,6975,6977,6979,6980,6982,6983,6985,6986,6987,6988,6990,6990,6991,6992,6993,6994,6994,6995,6995,6995,6995,6996,6996,6996,6995,6995,6995,6994,6994,6993,6993,6992,6991,6990,6989,6988,6987,6986,6985,6983,6982,6980,6979,6977,6975,6973,6971,6969,6967,6965,6963,6960,6958,6956,6953,6950,6948,6945,6942,6939,6937,6934,6930,6927,6924,6921,6918,6914,6911,6908,6904,6901,6897,6893,6890,6886,6882,6878,6875,6871,6867,6863,6859,6855,6851,6847,6843,6839,6835,6830,6826,6822,6818,6814,6809,6805,6801,6797,6793,6788,6784,6780,6776,6772,6767,6763,6759,6755,6751,6747,6743,6738,6734,6730,6726,6722,6719,6715,6711,6707,6703,6699,6696,6692,6688,6685,6681,6678,6674,6671,6668],"N":[172,174,175,176,177,179,180,182,183,185,186,188,190,192,194,195,197,199,202,204,206,208,210,213,215,217,220,222,225,227,230,233,235,238,241,244,247,249,252,255,258,261,264,268,271,274,277,280,284,287,290,294,297,300,304,307,311,314,318,321,325,328,332,336,339,343,347,350,354,358,361,365,369,373,376,380,384,388,392,395,399,403,407,410,414,418,422,426,429,433,437,441,444,448,452,456,459,463,467,470,474,478,481,485,489,492,496,499,503,506,510,513,517,520,524,527,530,534,537,540,544,547,550,553,556,559,562,565,568,571,574,577,580,583,585,588,591,594,596,599,601,604,606,609,611,613,616,618,620,622,624,626,628,630,632,634,636,637,639,641,642,644,645,647,648,650,651,652,653,654,656,657,658,659,659,660,661,662,662,663,663,664,664,665,665,665,666,666,666,666,666,666,666,666,665,665,665,664,664,664,663,662,662,661,660,660,659,658,657,656,655,654,653,651,650,649,647,646,645,643,642,640,638,637,635,633,632,630,628,626,624,622,620,618,616,614,612,609,607,605,603,600,598,596,593,591,588,586,583,581,578,576,573,570,568,565,563,560,557,554,552,549,546,544,541,538,535,532,530,527,524,521,519,516,513,510,508,505,502,499,497,494,491,488,486,483,480,478,475,473,470,467,465,462,460,457,455,453,450,448,446,443,441,439,437,434,432,430,428,426,424,422,420,419,417,415,413,412,410,409,407,405,404,403,401,400,399,398,396,395,394,393,392,392,391,390,389,389,388,388,387,387,386,386,386,385,385,385,385,385,385,386,386,386,386,387,387,388,388,389,389,390,391,392,393,394],"J":[14641,14635,14628,14621,14614,14606,14599,14590,14582,14573,14564,14555,14546,14536,14526,14516,14506,14495,14485,14474,14462,14451,14440,14428,14416,14404,14392,14379,14367,14354,14342,14329,14316,14303,14290,14277,14264,14251,14237,14224,14211,14198,14184,14171,14158,14145,14132,14119,14105,14093,14080,14067,14054,14042,14029,14017,14005,13993,13981,13969,13958,13946,13935,13924,13913,13903,13892,13882,13872,13862,13853,13844,13835,13826,13818,13809,13801,13794,13786,13779,13773,13766,13760,13754,13748,13743,13738,13733,13729,13725,13721,13717,13714,13711,13709,13706,13705,13703,13702,13701,13700,13700,13700,13700,13700,13701,13703,13704,13706,13708,13711,13713,13716,13720,13723,13727,13732,13736,13741,13746,13751,13757,13763,13769,13776,13783,13790,13797,13805,13813,13821,13829,13838,13847,13856,13865,13875,13885,13895,13906,13916,13927,13938,13950,13961,13973,13985,13997,14010,14022,14035,14048,14061,14075,14088,14102,14116,14131,14145,14160,14174,14189,14204,14220,14235,14251,14267,14283,14299,14315,14332,14348,14365,14382,14399,14416,14433,14451,14468,14486,14504,14522,14540,14558,14577,14595,14614,14632,14651,14670,14689,14708,14727,14747,14766,14786,14805,14825,14845,14865,14885,14905,14925,14945,14965,14986,15006,15027,15047,15068,15089,15109,15130,15151,15172,15193,15214,15235,15256,15278,15299,15320,15341,15363,15384,15406,15427,15449,15470,15492,15513,15535,15556,15578,15600,15621,15643,15665,15686,15708,15730,15752,15773,15795,15817,15839,15860,15882,15904,15925,15947,15969,15990,16012,16034,16055,16077,16098,16120,16141,16163,16184,16205,16227,16248,16269,16290,16311,16332,16353,16374,16395,16416,16437,16458,16478,16499,16519,16540,16560,16581,16601,16621,16641,16661,16681,16700,16720,16740,16759,16778,16798,16817,16836,16855,16874,16892,16911,16929,16948,16966,16984,17002,17020,17037,17055,17072,17089,17106,17123,17140,17157,17173,17189,17205,17221,17237,17252,17268,17283,17298,17313,17328,17342,17356,17370,17384,17398,17411,17424,17437,17450,17463,17475,17487,17499,17511,17522,17533,17544,17555,17565,17575,17585,17595,17604,17613,17622,17631,17639,17647,17655,17662,17669,17676,17683,17689,17695,17701,17706,17711,17716,17721,17725,17729,17732],"S":[835,839,843,847,852,857,861,866,872,877,882,888,894,900,906,912,918,925,932,938,945,953,960,967,975,983,990,998,1006,1015,1023,1031,1040,1049,1058,1067,1076,1085,1094,1104,1113,1123,1133,1143,1153,1163,1173,1183,1194,1204,1215,1225,1236,1247,1258,1268,1280,1291,1302,1313,1324,1336,1347,1359,1371,1382,1394,1406,1418,1429,1441,1453,1466,1478,1490,1502,1514,1526,1539,1551,1563,1576,1588,1601,1613,1626,1638,1651,1663,1676,1688,1701,1713,1726,1739,1751,1764,1777,1789,1802,1814,1827,1840,1852,1865,1877,1890,1902,1915,1927,1940,1952,1965,1977,1989,2002,2014,2026,2039,2051,2063,2075,2087,2099,2111,2123,2135,2147,2158,2170,2182,2193,2205,2216,2228,2239,2250,2261,2272,2283,2294,2305,2316,2327,2337,2348,2358,2369,2379,2389,2399,2409,2419,2429,2439,2449,2458,2468,2477,2486,2495,2504,2513,2522,2530,2539,2547,2556,2564,2572,2580,2588,2595,2603,2610,2618,2625,2632,2639,2645,2652,2658,2665,2671,2677,2683,2689,2694,2700,2705,2710,2715,2720,2724,2729,2733,2737,2741,2745,2749,2753,2756,2759,2762,2765,2768,2770,2773,2775,2777,2779,2781,2782,2783,2785,2786,2786,2787,2788,2788,2788,2788,2788,2787,2787,2786,2785,2784,2783,2781,2780,2778,2776,2774,2772,2769,2767,2764,2761,2758,2755,2751,2748,2744,2740,2736,2732,2727,2723,2718,2713,2709,2703,2698,2693,2687,2682,2676,2670,2664,2658,2652,2646,2639,2633,2626,2619,2612,2605,2598,2591,2584,2577,2570,2562,2555,2547,2540,2532,2524,2516,2509,2501,2493,2485,2477,2469,2461,2453,2445,2437,2429,2421,2414,2406,2398,2390,2382,2374,2366,2359,2351,2343,2336,2328,2321,2313,2306,2299,2291,2284,2277,2270,2264,2257,2250,2244,2237,2231,2225,2219,2213,2207,2201,2196,2190,2185,2180,2175,2170,2165,2161,2156,2152,2148,2144,2141,2137,2134,2130,2127,2124,2122,2119,2117,2114,2112,2111,2109,2107,2106,2105,2104,2103,2103,2102,2102,2102,2102,2103,2103,2104,2105,2106,2107,2109],"P":[30437,30440,30443,30446,30449,30452,30455,30458,30461,30464,30467,30470,30473,30476,30480,30483,30486,30489,30492,30495,30499,30502,30505,30508,30511,30514,30518,30521,30524,30527,30530,30533,30537,30540,30543,30546,30549,30552,30555,30559,30562,30565,30568,30571,30574,30577,30580,30583,30586,30589,30592,30595,30598,30600,30603,30606,30609,30612,30614,30617,30620,30623,30625,30628,30630,30633,30636,30638,30641,30643,30645,30648,30650,30652,30655,30657,30659,30661,30664,30666,30668,30670,30672,30674,30676,30678,30679,30681,30683,30685,30686,30688,30690,30691,30693,30694,30696,30697,30698,30700,30701,30702,30703,30704,30706,30707,30708,30709,30709,30710,30711,30712,30713,30713,30714,30714,30715,30715,30716,30716,30717,30717,30717,30717,30718,30718,30718,30718,30718,30718,30718,30717,30717,30717,30717,30716,30716,30715,30715,30714,30714,30713,30713,30712,30711,30710,30710,30709,30708,30707,30706,30705,30704,30703,30702,30700,30699,30698,30697,30695,30694,30692,30691,30690,30688,30686,30685,30683,30682,30680,30678,30677,30675,30673,30671,30669,30667,30666,30664,30662,30660,30658,30656,30654,30652,30649,30647,30645,30643,30641,30639,30637,30634,30632,30630,30628,30625,30623,30621,30619,30616,30614,30612,30609,30607,30605,30602,30600,30598,30595,30593,30591,30588,30586,30584,30581,30579,30577,30575,30572,30570,30568,30565,30563,30561,30559,30556,30554,30552,30550,30548,30546,30544,30541,30539,30537,30535,30533,30531,30529,30527,30525,30524,30522,30520,30518,30516,30514,30513,30511,30509,30508,30506,30505,30503,30502,30500,30499,30497,30496,30495,30493,30492,30491,30490,30489,30488,30487,30486,30485,30484,30483,30482,30481,30481,30480,30479,30479,30478,30477,30477,30477,30476,30476,30476,30475,30475,30475,30475,30475,30475,30475,30475,30475,30475,30475,30476,30476,30476,30477,30477,30478,30478,30479,30480,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30494,30495,30497,30498,30499,30501,30503,30504,30506,30507,30509,30511,30513,30515,30517,30518,30520,30522,30525,30527,30529,30531,30533,30535,30538,30540,30542,30545,30547,30549,30552,30554,30557,30559,30562,30565,30567,30570,30573,30575,30578,30581,30584,30586,30589,30592,30595,30598]};
+const sunLonAt = (y, mo, d) => {
+  const jd = Date.UTC(y, mo - 1, d, 12, 0) / 86400000 + 2440587.5 - 2451545.0, rad = Math.PI / 180;
+  const L = 280.460 + 0.9856474 * jd, g = (357.528 + 0.9856003 * jd) * rad;
+  return (((L + 1.915 * Math.sin(g) + 0.020 * Math.sin(2 * g)) % 360) + 360) % 360;
+};
+const ASP_NAME = { 0: 'conjunction', 90: 'square', 180: 'opposition', 120: 'trine' };
+const PL = {
+  S: { name: 'Saturn', orb: 3, asp: [0, 90, 180] },
+  P: { name: 'Pluto', orb: 1, asp: [0, 90, 180] },
+  U: { name: 'Uranus', orb: 1, asp: [0, 90, 180] },
+  N: { name: 'Neptune', orb: 1, asp: [0, 90, 180] },
+  J: { name: 'Jupiter', orb: 3, asp: [0, 120, 90, 180] },
+};
+const F27 = {
+  P0: 'A very intense period: Pluto sits exactly on your Sun. Whatever was held together by tight control or by someone else\'s will may fall apart: a role, a bond, your familiar picture of yourself. This can bring a personal crisis and a loss of footing, painful endings and a confrontation with what you have avoided for years. Life divides into before and after. Do not resist: what is meant to go will go, and the harder you hold on, the more it hurts.',
+  P90: 'A difficult period. Heavy pressure: circumstances corner you and demand a choice where staying the same is no longer possible. Conflicts, power struggles, dependency in relationships, losses and pressure to change. Everything hidden comes to the surface. Do not fight the circumstances: resistance breaks you, and change will come anyway.',
+  P180: 'A tough test through other people. Pressure, struggles for control, breakups, betrayal or conditions imposed on you by force. People show their true colours. Protect your boundaries, do not enter a power struggle, and steer clear of those who push you.',
+  U0: 'A bolt of lightning: sudden, unexpected changes that are not up for discussion. Your familiar way of life can collapse overnight: work, place, people, the way you see yourself. Plans may fall through, ties may break, and the ground can seem to vanish. You feel the urge to drop everything and break free. Look after your heart and your nervous system. Do not cut ties on impulse: change is unavoidable, but decide it consciously, not in a burst of emotion.',
+  U90: 'Nervous tension and derailed plans, unexpected conflicts, emergencies and the urge to drop everything. The familiar no longer holds, and abrupt moves now cost a lot. Take care of your nerves, your transport and your devices, and do not make irreversible decisions in the heat of the moment.',
+  U180: 'Unexpected changes come through other people: sudden breakups, partners leaving, other people\'s unpredictability. Freedom collides with commitment, and neither side can bear it. Do not hold on by force to what wants to leave, but do not destroy what can still be saved.',
+  N0: 'Neptune on your Sun: boundaries and clarity dissolve. It is easy to be misled, to believe promises or your own illusions, and to lose your footing and your energy. Exhaustion, unhealthy habits and losing yourself in someone else\'s life are possible. Do not commit to anything or decide anything important while things are foggy, and check every fact. Good for creativity and intuition, not good for abrupt moves.',
+  N90: 'Fog and self-deception: agreements become vague, people hold back the truth, and your energy drains away unnoticed. Deception, false hopes and a feeling that the ground is slipping are possible. Look after your health and do not trust fine words without checking.',
+  N180: 'Illusions and disappointments arrive through other people: deception, playing the victim, rescuing that makes you lose yourself. You may be taken advantage of without noticing at first. Do not rescue those who have not asked, do not dissolve into other people\'s problems, and do not commit to what you cannot see clearly.',
+  S0: 'A year that tests your maturity. Saturn sits on your Sun: everything that rested on "it will work out somehow" will collapse and demand a real foundation. Heaviness, fatigue, loneliness, limits and responsibility you cannot avoid. Overload can take a toll on your health. But what is laid down now will work for years. Do not take on everything at once: choose what matters most and keep a steady routine.',
+  S90: 'Pressure from circumstances, obstacles at every step and a feeling that you have to prove everything to everyone. Fatigue, deadlines burning and little help. This is a signal that your method needs to change, not just that you need to try harder. Protect your energy, your health and your routine, and do not decide anything on emotion.',
+  S180: 'Relationships and commitments go through a serious test. Partners, colleagues and agreements will show what everything really stands on, and what does not hold will fall. Coldness, breakups and formal disputes are possible. A time to set boundaries and deadlines honestly.',
+  J0: 'Expansion and good fortune. Jupiter on your Sun: opportunities, the right people, trips and learning appear. Act and show yourself rather than waiting.',
+  J120: 'An easy period: what you have started moves along without extra effort. A good time to launch projects, study and come to agreements.',
+  J90: 'A temptation to take on more than you can handle: promises, commitments, workload. The opportunities are real, but overload and over-promising end in disappointment. Match your plans to your strength.',
+  J180: 'A temptation to take on more than you need and to part ways with others over expectations. Inflated promises and arguments. The opportunities are there, but do not over-promise and do not inflate your plans.',
+};
+const MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fmtDay = (i) => { const d = new Date(Date.UTC(2027, 0, 1 + i)); return d.getUTCDate() + ' ' + MON[d.getUTCMonth()]; };
+function forecast2027(dd, mo, yy) {
+  const sun = sunLonAt(yy, mo, dd), diff = (a, b) => { const x = (((a - b) % 360) + 360) % 360; return Math.min(x, 360 - x); };
+  const res = [];
+  for (const k of ['P', 'U', 'N', 'S', 'J']) {
+    const pl = PL[k];
+    for (const a of pl.asp) {
+      const days = [];
+      for (let i = 0; i < 365; i++) if (Math.abs(diff(EPH27[k][i] / 100, sun) - a) <= pl.orb) days.push(i);
+      if (!days.length) continue;
+      const segs = []; let st = days[0], pr = days[0];
+      for (const i of days.slice(1)) { if (i - pr > 20) { segs.push([st, pr]); st = i; } pr = i; }
+      segs.push([st, pr]);
+      res.push({ k, a, segs });
+    }
+  }
+  return res;
+}
+const HJ = ["The self. A surge of confidence, new possibilities, a good time to change your image and make yourself known.", "Resources and skills. New possibilities to use what you have; review your habits.", "Communication, learning, trips, negotiations. Many useful contacts.", "Home, family, property. Moves, home changes, warmth in the family.", "Creativity, love, children, joy. A good time for romance and self-expression.", "Work and health. New tasks, useful habits, putting things in order.", "Partnership and marriage. Supportive alliances, the right people nearby.", "Shared resources and deep change. You may receive support from outside.", "Study, long trips, beliefs, faith. A wider horizon and contacts abroad.", "Career and status. Growth, recognition, good offers.", "Friends, communities, goals. Useful acquaintances and the support of like-minded people.", "Inner growth, solitude, spiritual practice. Help arrives quietly: rest and recover."];
+const HS = ["The self. Discipline, routine and maturity are needed; do not rush results.", "Resources. Time to put your affairs in order and lay a foundation for the long term.", "Communication and study. Speak less and to the point, study systematically, avoid scattering yourself.", "Home and family. Responsibility for loved ones; housing matters need patience.", "Creativity and children. Joy takes effort: less ease, more work.", "Work and health. A heavier load: protect your energy and keep a routine.", "Relationships. A test of strength: what holds will stay, what does not will go.", "Shared resources and obligations. Avoid risks, keep your commitments, protect your energy.", "Study and beliefs. Choose one direction and go deeper rather than wider.", "Career. Demands are higher, but results will last for years.", "Friends and goals. Your circle narrows to reliable people; your goals need clarifying.", "Inner work. Let go of the old, conserve your energy, do not take on extra."];
+// Life-area blocks: [emoji, headline, house and area, In life this looks like, [what to do x3], pay attention to, theme of the year, step for the summary]
+const JB = [
+  ['🌟', 'A year of confidence and new beginnings', '1st house, the self: confidence, appearance, personal initiatives', 'a surge of energy, a wish to change something, a chance to make yourself known: a new job, a new image, a project under your own name.', ['start the thing you have been putting off', 'refresh your image or your workspace', 'say out loud what you want'], 'growth is a possibility, not a guarantee: check your plans against your real strength.', 'confidence', 'make yourself known and start what you postponed'],
+  ['💼', 'A time to put your resources in order', '2nd house, resources: your abilities, skills, time, personal belongings', 'a reason to review what you have to work with: skills, time, energy, belongings, habits.', ['write down what you have: skills, contacts, time', 'decide where you want to direct your energy this year', 'keep notes so you can see the whole picture'], 'this is a guide, not an instruction: make decisions based on your own judgment.', 'resources', 'put your resources in order'],
+  ['💬', 'Many useful contacts', '3rd house, communication and learning: correspondence, negotiations, courses, short trips', 'new acquaintances, invitations to courses, offers to speak, work-related trips.', ['say yes to meetings and courses', 'share what you know: write and speak', 'keep a list of useful contacts'], 'choose two or three directions: you cannot do everything at once.', 'communication', 'make contacts and keep learning'],
+  ['🏡', 'Warmth at home and changes with housing', '4th house, home and family: housing, relatives, daily life', 'talk of moving or renovating, support from relatives, warm family gatherings.', ['settle the housing questions that have been hanging', 'bring the family together around a shared project', 'update something at home that has long needed it'], 'do not rush big decisions: weigh them without fuss.', 'home', 'settle matters of home and family'],
+  ['💞', 'A time of joy and love', '5th house, creativity, love and children: hobbies, dates, relationships with children', 'new interests, romance, a wish to express yourself, joy in time with children.', ['show people your creative work', 'plan dates and trips for two', 'set aside time for what brings you joy'], 'do not hand out promises on a wave of feeling: check them with a clear head.', 'joy', 'express yourself and add joy to your life'],
+  ['🛠', 'New tasks and useful habits', '6th house, work and health: tasks, colleagues, routine', 'new tasks and projects, more responsibilities, interest in routine and wellbeing.', ['take a task that helps you grow', 'start one useful habit', 'hand small matters over to others'], 'a growing workload should not eat into your rest.', 'work', 'take on new tasks and make useful habits stick'],
+  ['🤝', 'A year of strong alliances', '7th house, partnership', 'new important acquaintances, offers of cooperation, stronger relationships as a couple, people who come to help on their own.', ['say yes to meetings and introductions, even if it feels like "not now"', 'talk through the plans for the year with your partner', 'put important agreements in writing: alliances of this period can last'], 'growth through people does not mean "others will do it for me". Choose those who are going your way.', 'alliances', 'open yourself to people and alliances'],
+  ['🤲', 'Support and shared resources', '8th house, shared resources and transformation', 'the theme of what is shared: family, partner, help from relatives, agreements about what you hold in common. Also deep inner change: you let go of the old and make room for the new.', ['talk with those close to you about how your shared matters are arranged', 'do not hesitate to ask for and accept help', 'take important decisions carefully and, where needed, consult a qualified professional'], 'support comes to those who say clearly what they need.', 'support', 'lean on the support of those close to you'],
+  ['🌍', 'A wider horizon', '9th house, learning, long trips and beliefs: courses, travel, contacts abroad', 'study, travel, time with people from other countries and cultures, a change of outlook.', ['enrol in a course', 'plan a trip', 'find a mentor in the field you care about'], 'choose one direction: breadth is good when it leads to a result.', 'knowledge', 'learn and widen your horizon'],
+  ['🎯', 'Growth in career and recognition', '10th house, career and status: position, reputation, leadership', 'good offers, attention from management, recognition of your results.', ['speak up about your results and discuss a promotion', 'make yourself visible', 'take a role with more responsibility'], 'take on only as much as you can see through.', 'career', 'speak up about results and take on new roles'],
+  ['👥', 'The support of like-minded people', '11th house, friends and goals: communities, acquaintances, plans for the future', 'useful acquaintances, invitations to communities, support from friends, clarity about your goals.', ['join a community around your interests', 'put your goal for the year into words', 'ask advice from those who have already walked your path'], 'surround yourself with people who grow, not people who complain.', 'friends', 'find like-minded people and clarify your goals'],
+  ['🌙', 'A time of recovery and inner growth', '12th house, the inner world: solitude, rest, practices, looking back', 'a need for quiet, intuitive nudges, help that arrives unnoticed.', ['set aside time for rest and silence', 'finish what is unfinished', 'look back over past years and let go of what you no longer need'], 'do not hurry with outward steps: your strength is gathering inside right now.', 'recovery', 'rest and take stock'],
+];
+const SB = [
+  ['🧭', 'A year of maturity and routine', '1st house, the self: routine, habits, way of life', 'everything that rested on "somehow" asks for a foundation: sleep routine, nutrition, realistic goals.', ['build a routine for sleep and meals', 'let go of what you do not need', 'set goals you can check'], 'do not rush results: they come slowly, but they last.', 'maturity', 'build a routine and set realistic goals'],
+  ['📒', 'Order in your affairs and resources', '2nd house, resources: tracking, plans, personal limits', 'the year teaches you to keep track: where your time and energy go and what you can rely on.', ['once a month, review what has been done', 'let go of what you do not need', 'plan with a reserve of energy and time'], 'do not take on more than you can realistically handle.', 'order in your affairs', 'put your affairs and resources in order'],
+  ['🎯', 'Say less, achieve more', '3rd house, communication and learning', 'negotiations, correspondence, documents, study. The year tests your words with deeds.', ['choose one course of study and see it through', 'before an important conversation, write down your 3 main points', 'fewer promises, more done'], 'ten courses started this year will not work, but one completed will pay off for years.', 'precise words', 'study systematically and speak to the point'],
+  ['🏠', 'Responsibility for loved ones', '4th house, home and family: housing, relatives, daily life', 'more care for relatives; housing matters need patience and time.', ['share out duties in the family', 'handle housing matters without hurry', 'make time for older relatives'], 'do not take everything on yourself: asking for help is not weakness.', 'family support', 'share out duties in the family'],
+  ['🎨', 'Joy through effort', '5th house, creativity and children: hobbies, projects, children', 'what you love doing needs regularity, and children need consistency.', ['do what you love on a schedule', 'do it rather than wait for inspiration', 'be consistent with children'], 'less ease, more work: but the result will be real.', 'effort', 'do what you love on a schedule'],
+  ['⚖️', 'Work without overload', '6th house, work and health: workload, routine, wellbeing', 'the workload is higher than usual and tiredness builds up faster.', ['plan rest as strictly as you plan work', 'see a doctor if you notice worrying symptoms', 'cut back on small commitments'], 'do not push to the point of breakdown: you need your strength for the whole year.', 'routine', 'keep a routine and protect your energy'],
+  ['🪢', 'Relationships tested for strength', '7th house, relationships: partner, business partners, agreements', 'it becomes clear what holds and what does not; agreements are tested by action.', ['speak openly about boundaries', 'put agreements in writing', 'value those who stay close in hard times'], 'do not break things off in the heat of emotion: give the situation time to become clear.', 'tested bonds', 'talk about boundaries and value reliable people'],
+  ['🧾', 'Honest commitments', '8th house, shared commitments: agreements, joint matters, keeping your word', 'the year asks for clarity: who is responsible for what and what has been promised.', ['keep your promises as planned', 'do not take on new commitments without need', 'record agreements in writing'], 'take important decisions carefully and, where needed, consult a qualified professional.', 'honest commitments', 'keep your commitments and record agreements'],
+  ['📚', 'Depth instead of breadth', '9th house, learning and beliefs: courses, trips, convictions', 'you need to choose a direction and go deep rather than try everything.', ['choose one subject', 'study it systematically', 'test what you know in practice'], 'ten courses started will not work, one finished will.', 'depth', 'choose one direction and go deeper'],
+  ['🏔', 'A career for years ahead', '10th house, career: position, reputation, responsibility', 'demands are higher and there is more responsibility, but the result lasts.', ['take on responsible tasks', 'document your results', 'do not leave in a hurry'], 'recognition comes later, but it proves lasting.', 'profession', 'take on responsible tasks and document your results'],
+  ['🧩', 'A reliable circle', '11th house, friends and goals: acquaintances, communities, plans', 'your circle narrows to those who are truly there for you; your goals need clarifying.', ['keep the people who support you', 'clarify your goals for the year', 'do not waste time on empty meetings'], 'fewer people does not mean less support.', 'a reliable circle', 'keep a reliable circle and clarify your goals'],
+  ['🍂', 'A time to let go of the old', '12th house, the inner world: rest, inner work, looking back', 'a time to close old chapters and make room for the new.', ['close what is unfinished', 'find a practice that calms you', 'protect your energy and do not take on extra'], 'rest right now is work too.', 'inner work', 'let go of the old and protect your energy'],
+];
+function noAspectText(name, dd, mo, yy) {
+  const sg = Math.floor((((sunLonAt(yy, mo, dd)) % 360) + 360) % 360 / 30), h = (p) => ((p - sg + 12) % 12);
+  const j1 = JB[h(4)], j2 = JB[h(5)], s = SB[h(0)];
+  const blk = (b, head, planet, when) => `${b[0]} ${head}: ${b[1][0].toLowerCase() + b[1].slice(1)}\n${planet} moves through your ${b[2]}${when}.\nIn life this looks like: ${b[3]}\n\nWhat to do:\n${b[4].map(x => '• ' + x).join('\n')}\n\nPay attention: ${b[5]}`;
+  const m1 = `✨ ${name ? name + ': ' : ''}2027 is your year of ${j1[6]} and ${s[6]}\n\nBased on your birth date, 2027 brings no difficult periods: nothing stands in the way of moving forward. That is good news: you will have the strength and the space to build rather than defend.\n\nTwo planets support the year:\n🟡 Jupiter is the planet of growth. Where it passes, life offers more opportunities, people and support: the key is to notice them and take them.\n🪐 Saturn is the planet of discipline. Where it passes, life asks for order, and rewards consistency with lasting results.\n\n` + blk(j1, 'January – July', 'Jupiter', ' (until 26 July)');
+  const m2 = blk(j2, '26 July – December', 'Jupiter', ' (from 26 July)') + '\n\n' + blk(s, 'The whole year', 'Saturn', '');
+  const m3 = `📌 Your 2027 in three steps:\n• first half of the year: ${j1[7]}\n• second half of the year: ${j2[7]}\n• all year: ${s[7]}\n\nThis is a general picture by Sun sign, with houses counted from your Sun sign. It shows a direction, not your personal dates.\n\nFrom your exact birth time and place, Natalia can read your whole chart (houses, Moon, Ascendant) and show:\n• which months open windows of opportunity\n• where in your life this will be felt most strongly\n• what to do to get the most out of the year\n\nYou have just seen a fragment of the 2027 forecast produced by a program. Natalia prepares the full forecast by hand only: from your exact birth time and place, taking your whole chart into account. You can book a consultation with the link below.`;
+  return [m1, m2, m3].join('\u0001');
+}
+// Period blocks: [emoji, headline, what is happening, In life this looks like, [steps], pay attention to, step for the summary]
+const FB = {
+  P0: ['🌋', 'A year of reviewing your foundations', 'Pluto sits exactly on your Sun (conjunction)', 'deep change in what you rely on: a role, familiar relationships, your image of yourself. A "before and after" feeling may appear. What was held together by tight control will need rethinking.', ['write down what in your life is truly yours and what is held in place only by habit', 'do not make big decisions in the heat of the moment: give yourself a day', 'find a person or a practice that gives you support'], 'resisting takes more energy than the change itself. This is a time to look honestly at what has long asked for your attention.', 'review what you rely on'],
+  P90: ['⛰', 'A period of pressure and choice', 'Pluto presses on your Sun (square)', 'circumstances push you toward a choice where "as it was" is not an option: tension with people, struggles for influence, dependency in relationships, hidden things coming out.', ['name what you really need in the disputed situation', 'choose by your own values, not under pressure', 'do not enter a power struggle: look for an agreement'], 'do not fight the circumstances: change will come, and it is better to meet it consciously.', 'choose by your own values'],
+  P180: ['🪞', 'A time when people show who they are', 'Pluto stands opposite your Sun (opposition)', 'pressure comes through others: struggles for control, other people\'s conditions, conversations after which relationships change. People show their true colours.', ['state your boundaries calmly and in advance', 'do not enter a power struggle', 'rely on those who have stood the test of time'], 'do not decide to break up at the height of emotion: give the situation two or three days.', 'protect your boundaries and rely on proven people'],
+  U0: ['⚡', 'A period of sharp turns', 'Uranus sits exactly on your Sun (conjunction)', 'unexpected changes: your familiar way of life, your work, your surroundings or the way you see yourself can shift suddenly. You feel the urge to drop everything and break free.', ['leave some free time in your schedule', 'write down what you want to change first, then act', 'look after your nervous system: sleep and screen-free pauses'], 'changes come fast, but you can decide about them consciously rather than on impulse.', 'leave room in your schedule and decide consciously'],
+  U90: ['🌩', 'A time of nervous tension', 'Uranus presses on your Sun (square)', 'plans fall through, unexpected conflicts arise, you want to drop everything. The familiar does not hold, and abrupt moves now backfire.', ['build extra time into your plans', 'pay more attention to devices, transport and small details', 'postpone irreversible decisions by a day'], 'emotions run stronger than usual in this period: check important things with a clear head.', 'postpone irreversible decisions by a day'],
+  U180: ['🔀', 'Change arrives through people', 'Uranus stands opposite your Sun (opposition)', 'surprises come through others: sudden changes in the plans of partners and loved ones, other people\'s unpredictability, a clash between freedom and commitment.', ['talk about expectations out loud, do not count on being guessed', 'leave people free to choose', 'have a backup plan for important meetings'], 'do not hold on by force to what is leaving, and do not break what can be kept.', 'talk about expectations out loud'],
+  N0: ['🌫', 'A time to check things and not hurry', 'Neptune sits exactly on your Sun (conjunction)', 'boundaries and clarity dissolve: it is easy to believe attractive promises or your own illusions, and tiredness sets in. On the other hand, creativity and intuition grow stronger.', ['check facts and put agreements in writing', 'do not decide anything important in the fog: rest first', 'channel your sensitivity into creativity, music, nature'], 'intuition is strong in this period, but it needs the support of facts.', 'check facts and protect your clarity'],
+  N90: ['🌁', 'A period of blurred agreements', 'Neptune presses on your Sun (square)', 'agreements become vague, people leave things unsaid, energy slips away unnoticed, false hopes appear.', ['clarify the details: who, what and by when', 'write agreements down', 'watch your sleep and your workload'], 'fine words are worth confirming with actions.', 'clarify details and write agreements down'],
+  N180: ['🫂', 'A time for careful caring', 'Neptune stands opposite your Sun (opposition)', 'illusions and disappointments come through others, you want to rescue everyone, and it is easy to dissolve in other people\'s problems.', ['help where you are asked and within your own strength', 'do not take on other people\'s commitments', 'set aside time just for yourself'], 'caring for others does not cancel caring for yourself.', 'help within your own strength'],
+  S0: ['🏛', 'A year of maturity and foundation', 'Saturn sits exactly on your Sun (conjunction)', 'everything that rested on "somehow" asks for a foundation. More responsibility, tiredness, a sense of limits, but what is laid down now will work for years.', ['choose the 2-3 main things for the year and let go of the rest', 'build a routine of sleep, rest and workload', 'take small steps regularly'], 'do not take on everything at once: this year rewards choice and consistency.', 'choose what matters most and act regularly'],
+  S90: ['🧗', 'A period of obstacles and perseverance', 'Saturn presses on your Sun (square)', 'it feels as if you have to prove everything from scratch: deadlines burn, help is scarce, fatigue builds up. This is a signal that it is time to change your way of working.', ['break big tasks into small steps', 'ask for help directly', 'build rest into your schedule'], 'decisions made on emotion are worse in this period than decisions made after a pause.', 'ask for help and take pauses'],
+  S180: ['⚖️', 'A test of relationships and agreements', 'Saturn stands opposite your Sun (opposition)', 'partners, colleagues and agreements show what everything stands on. Coolness, serious conversations and disputes over commitments are possible.', ['state your boundaries and deadlines honestly', 'put agreements in writing', 'value those who stay reliable'], 'what holds will grow stronger, and what does not will become visible.', 'state boundaries and deadlines'],
+  J0: ['🌟', 'A period of opportunity', 'Jupiter sits exactly on your Sun (conjunction)', 'opportunities, the right people, trips and learning appear: life comes to meet you.', ['talk about your plans out loud', 'say yes to useful introductions', 'start what you have been putting off'], 'opportunities do not come by themselves: you need to notice them and take them.', 'make yourself known and act'],
+  J120: ['🍀', 'A time of easy flow', 'Jupiter supports your Sun (trine)', 'what you have started moves along without extra effort: a good time to launch projects, study and come to agreements.', ['launch what is already ready', 'come to an agreement on what you have been postponing', 'choose something new you want to learn'], 'ease does not replace a plan: write down what you want to achieve.', 'launch projects and learn'],
+  J90: ['🎈', 'A temptation to take on more', 'Jupiter presses on your Sun (square)', 'there are many opportunities and you want to take everything at once: promises, workload, new projects.', ['choose the main tasks and set the rest aside', 'do not promise more than you really can', 'keep a reserve of energy'], 'extra promises end in disappointment.', 'match your plans and promises to your strength'],
+  J180: ['🎈', 'A time to align expectations', 'Jupiter stands opposite your Sun (opposition)', 'there is a temptation to take on more and to part ways with others over expectations: inflated promises and arguments.', ['discuss expectations in advance', 'do not inflate your plans', 'check how you were understood'], 'the opportunities are there, and it is best to take them within your strength.', 'discuss expectations in advance'],
+};
+const PD = { J: '🟡 Jupiter is the planet of growth. Where it passes, life offers more opportunities, people and support: the key is to notice them and take them.', S: '🪐 Saturn is the planet of discipline. Where it passes, life asks for order, and rewards consistency with lasting results.', P: '⚫ Pluto is the planet of deep change. Where it passes, life asks you to review what you rely on and make room for the new.', U: '⚡ Uranus is the planet of unexpected turns. It brings sudden events and a pull toward freedom.', N: '🌫 Neptune is the planet of fog and intuition. It blurs clarity and heightens sensitivity, so it is important to check facts.' };
+function forecastText(name, dd, mo, yy) {
+  const r = forecast2027(dd, mo, yy);
+  if (!r.length) return noAspectText(name, dd, mo, yy);
+  r.sort((x, y) => x.segs[0][0] - y.segs[0][0]);
+  const per = (x) => x.segs.map(([a, b]) => `${fmtDay(a)} – ${fmtDay(b)} 2027`).join('; ');
+  const blk = (x) => { const b = FB[x.k + x.a]; return `${b[0]} ${per(x)}: ${b[1]}\n${b[2]}.\nIn life this looks like: ${b[3]}\n\nWhat to do:\n${b[4].map(t => '• ' + t).join('\n')}\n\nPay attention: ${b[5]}`; };
+  const hard = r.some(x => x.k !== 'J'), n = r.length;
+  const hook = hard ? `✨ ${name ? name + ': ' : ''}2027 is a year that asks for attention and support\n\nBy your Sun, 2027 holds ${n === 1 ? 'one key period' : n + ' key periods'}. This is not a verdict: you know the timing in advance and can prepare.` : `✨ ${name ? name + ': ' : ''}2027 is a year of opportunity\n\nBy your Sun, Jupiter supports you in 2027: there is something to notice and take.`;
+  const planets = [...new Set(r.map(x => x.k))].map(k => PD[k]).join('\n');
+  const m1 = `${hook}\n\nA few words about the planets:\n${planets}\n\n${blk(r[0])}`;
+  const rest = r.slice(1).map(blk).join('\n\n');
+  const steps = r.map(x => `• ${fmtDay(x.segs[0][0])}: ${FB[x.k + x.a][6]}`).join('\n');
+  const m3 = `📌 Your 2027 in order:\n${steps}\n\nThis is a general picture by Sun sign. It shows a direction, not your personal dates. It is a guide, not an instruction.\n\nFrom your exact birth time and place, Natalia can read your whole chart (houses, Moon, Ascendant) and show:\n• which weeks will call for more support\n• where in your life this will be felt most strongly\n• what to do to get through the year more calmly and get the most out of it\n\nYou have just seen a fragment of the 2027 forecast produced by a program. Natalia prepares the full forecast by hand only: from your exact birth time and place, taking your whole chart into account. You can book a consultation with the link below.`;
+  return (rest ? [m1, rest, m3] : [m1, m3]).join('\u0001');
+}
+/*CORE_END*/
+
+// ===== Date validation (new; the bot parses dates differently) =====
+function parseBirthDate(str, now) {
+  const m = /^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{4})$/.exec(String(str).trim());
+  if (!m) return { error: 'Please enter the date as DD/MM/YYYY (day first), for example 27/03/1990.' };
+  const dd = +m[1], mo = +m[2], yy = +m[3];
+  const dt = new Date(Date.UTC(yy, mo - 1, dd));
+  if (mo < 1 || mo > 12 || dd < 1 || dt.getUTCFullYear() !== yy || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== dd) return { error: 'That date does not exist. Please check the day, month and year.' };
+  const t = now || new Date();
+  if (yy < 1900) return { error: 'Please enter a birth year of 1900 or later.' };
+  if (dt.getTime() > Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) return { error: 'The birth date cannot be in the future.' };
+  return { dd, mo, yy };
+}
+</script>
+<script>
+(function () {
+  var form = document.getElementById('fcForm'), input = document.getElementById('bd'),
+      err = document.getElementById('bdErr'), out = document.getElementById('result');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.textContent = '';
+    var r = parseBirthDate(input.value);
+    if (r.error) { out.hidden = true; out.textContent = ''; err.textContent = r.error; return; }
+    var text = forecastText('', r.dd, r.mo, r.yy);
+    out.textContent = '';
+    text.split('\u0001').forEach(function (p) {
+      var d = document.createElement('div');
+      d.className = 'fc-part';
+      d.textContent = p; // textContent only: output is never interpreted as HTML
+      out.appendChild(d);
+    });
+    out.hidden = false;
+    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+</script>
+</body>
+</html>
