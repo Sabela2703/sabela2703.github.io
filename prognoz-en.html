@@ -32,8 +32,8 @@
   .form-box{margin-top:34px; background:rgba(255,255,255,.03); border:1px solid rgba(232,197,106,.18); border-radius:16px; padding:26px 28px;}
   label{display:block; font-size:18px; color:var(--gold-bright); margin-bottom:8px;}
   .row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
-  input[type=text]{font-family:var(--serif-body); font-size:21px; padding:12px 18px; width:220px; max-width:100%; color:#fbf3e4; background:var(--night-2); border:1.5px solid rgba(232,197,106,.4); border-radius:12px; outline:none;}
-  input[type=text]:focus{border-color:var(--gold-bright);}
+  select, input[type=text]{font-family:var(--serif-body); font-size:21px; padding:12px 18px; width:220px; max-width:100%; color:#fbf3e4; background:var(--night-2); border:1.5px solid rgba(232,197,106,.4); border-radius:12px; outline:none;}
+  select:focus, input[type=text]:focus{border-color:var(--gold-bright);}
   .hint{font-size:16px; color:rgba(246,236,216,.6); margin-top:10px;}
   .err{color:#ff9d8f; font-size:18px; margin-top:12px; min-height:1.2em;}
   .btn{display:inline-flex; align-items:center; gap:8px; font-family:var(--serif-body); font-size:19.5px; padding:13px 28px; border-radius:999px; text-decoration:none; border:none; cursor:pointer;}
@@ -59,12 +59,14 @@
   <p class="lead">Enter your birth date to see which planets touch your Sun in 2027, and when. The calculation runs right in your browser: your date is never sent anywhere or stored.</p>
 
   <form class="form-box" id="fcForm" autocomplete="off" novalidate>
-    <label for="bd">Date of birth</label>
+    <label for="bm">Date of birth</label>
     <div class="row">
-      <input type="text" id="bd" name="bd" inputmode="numeric" placeholder="DD/MM/YYYY" maxlength="10" autocomplete="off" aria-describedby="bdHint bdErr">
+      <select id="bm" style="width:200px" name="bm" aria-label="Month" aria-describedby="bdHint bdErr"><option value="">Month</option><option value="1">January</option><option value="2">February</option><option value="3">March</option><option value="4">April</option><option value="5">May</option><option value="6">June</option><option value="7">July</option><option value="8">August</option><option value="9">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select>
+      <select id="bdd" style="width:110px" name="bdd" aria-label="Day" aria-describedby="bdHint bdErr"><option value="">Day</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option><option value="17">17</option><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option><option value="26">26</option><option value="27">27</option><option value="28">28</option><option value="29">29</option><option value="30">30</option><option value="31">31</option></select>
+      <input type="text" id="by" name="by" inputmode="numeric" placeholder="Year" aria-label="Year" maxlength="4" autocomplete="off" aria-describedby="bdHint bdErr" style="width:110px">
       <button type="submit" class="btn btn-gold">Show my forecast</button>
     </div>
-    <div class="hint" id="bdHint">For example, 27/03/1990 (day first). This is a general forecast by Sun sign, without birth time or place.</div>
+    <div class="hint" id="bdHint">Choose month, day and year, for example March 27, 1990. This is a general forecast by Sun sign, without birth time or place.</div>
     <div class="err" id="bdErr" role="alert"></div>
   </form>
 
@@ -214,7 +216,7 @@ function forecastText(name, dd, mo, yy) {
 // ===== Date validation (new; the bot parses dates differently) =====
 function parseBirthDate(str, now) {
   const m = /^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{4})$/.exec(String(str).trim());
-  if (!m) return { error: 'Please enter the date as DD/MM/YYYY (day first), for example 27/03/1990.' };
+  if (!m) return { error: 'Please enter a valid four-digit birth year.' };
   const dd = +m[1], mo = +m[2], yy = +m[3];
   const dt = new Date(Date.UTC(yy, mo - 1, dd));
   if (mo < 1 || mo > 12 || dd < 1 || dt.getUTCFullYear() !== yy || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== dd) return { error: 'That date does not exist. Please check the day, month and year.' };
@@ -226,12 +228,12 @@ function parseBirthDate(str, now) {
 </script>
 <script>
 (function () {
-  var form = document.getElementById('fcForm'), input = document.getElementById('bd'),
+  var form = document.getElementById('fcForm'), fm = document.getElementById('bm'), fd = document.getElementById('bdd'), fy = document.getElementById('by'),
       err = document.getElementById('bdErr'), out = document.getElementById('result');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     err.textContent = '';
-    var r = parseBirthDate(input.value);
+    var r = (!fm.value || !fd.value || !fy.value.trim()) ? { error: 'Please choose the month and day and enter the year.' } : parseBirthDate(fd.value + '/' + fm.value + '/' + fy.value);
     if (r.error) { out.hidden = true; out.textContent = ''; err.textContent = r.error; return; }
     var text = forecastText('', r.dd, r.mo, r.yy);
     out.textContent = '';
