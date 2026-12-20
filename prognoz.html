@@ -224,7 +224,7 @@ function forecastText(name, dd, mo, yy) {
   const keys = [...new Set(r.map(x => x.k))];
   const names = keys.map(k => PL[k].name);
   const listed = names.length > 1 ? names.slice(0, -1).join(', ') + ' и ' + names[names.length - 1] : names[0];
-  const hook = `✨ ${name ? name + ': ' : ''}Прогноз на 2027 год\n\nВ течение 2027 года на твоё Солнце ${names.length === 1 ? 'будет оказывать влияние' : 'будут оказывать влияние'} ${listed}.`;
+  const hook = `✨ ${name ? name + ': ' : ''}Твой главный период 2027 года\n\nВ течение 2027 года на твоё Солнце ${names.length === 1 ? 'будет оказывать влияние' : 'будут оказывать влияние'} ${listed}.`;
   const descriptions = keys.map(k => planetGuide[k]).join('\n\n');
   const m1 = `${hook}\n\n${descriptions}\n\n${blk(r[0])}`;
   const rest = r.slice(1).map(blk).join('\n\n');
