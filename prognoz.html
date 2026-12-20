@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Бесплатный прогноз на 2027 год по дате рождения — Наталья Сарамуд</title>
-<meta name="description" content="Бесплатный прогноз на 2027 год по дате рождения: главные периоды года по вашему Солнцу. Расчёт выполняется в браузере, дата рождения никуда не отправляется.">
+<meta name="description" content="Бесплатный прогноз на 2027 год по дате рождения: важные периоды года по вашему Солнцу. Расчёт выполняется в браузере, дата рождения никуда не отправляется.">
 <link rel="canonical" href="https://astrologsaramud.ru/prognoz.html">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
@@ -51,7 +51,7 @@
 <div class="container">
   <a href="index.html" class="back-link">← На главную</a>
   <div class="kicker">Бесплатный прогноз</div>
-  <h1>Ваш главный период 2027 года</h1>
+  <h1>Ваш важный период 2027 года</h1>
   <p class="lead">Введите дату рождения, и вы увидите, какие планеты в 2027 году касаются вашего Солнца и когда. Расчёт идёт прямо в вашем браузере: дата никуда не отправляется и не сохраняется.</p>
 
   <form class="form-box" id="fcForm" autocomplete="off" novalidate>
@@ -224,7 +224,7 @@ function forecastText(name, dd, mo, yy) {
   const keys = [...new Set(r.map(x => x.k))];
   const names = keys.map(k => PL[k].name);
   const listed = names.length > 1 ? names.slice(0, -1).join(', ') + ' и ' + names[names.length - 1] : names[0];
-  const hook = `✨ ${name ? name + ': ' : ''}Твой главный период 2027 года\n\nВ течение 2027 года на твоё Солнце ${names.length === 1 ? 'будет оказывать влияние' : 'будут оказывать влияние'} ${listed}.`;
+  const hook = `✨ ${name ? name + ': ' : ''}Твой важный период 2027 года\n\nВ течение 2027 года на твоё Солнце ${names.length === 1 ? 'будет оказывать влияние' : 'будут оказывать влияние'} ${listed}.`;
   const descriptions = keys.map(k => planetGuide[k]).join('\n\n');
   const m1 = `${hook}\n\n${descriptions}\n\n${blk(r[0])}`;
   const rest = r.slice(1).map(blk).join('\n\n');
